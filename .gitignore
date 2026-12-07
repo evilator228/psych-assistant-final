@@ -1,0 +1,27 @@
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Локальные настройки и секреты
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Исходные PDF и обработанные RAG-данные
+data/sources/
+data/parsed_sources/
+data/rag_chunks.jsonl
+data/rag_index.jsonl
+data/source.pdf
+data/source.txt
+data/chunks.jsonl
+
+# Временные файлы
+*.log
+.DS_Store
+Thumbs.db

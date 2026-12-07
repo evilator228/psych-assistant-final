@@ -1,0 +1,73 @@
+
+[
+  {
+    "id": 1,
+    "question": "Что такое юмор?",
+    "category": "glossary",
+    "expected_tool": "lookup_glossary",
+    "expected_term": "юмор"
+  },
+  {
+    "id": 2,
+    "question": "Что такое ирония?",
+    "category": "glossary",
+    "expected_tool": "lookup_glossary",
+    "expected_term": "ирония"
+  },
+  {
+    "id": 3,
+    "question": "Что такое эмпатия?",
+    "category": "glossary",
+    "expected_tool": "lookup_glossary",
+    "expected_term": "эмпатия"
+  },
+  {
+    "id": 4,
+    "question": "Чем юмор отличается от смеха?",
+    "category": "comparison",
+    "expected_tool": "lookup_glossary",
+    "expected_term": "смех"
+  },
+  {
+    "id": 5,
+    "question": "Объясни, как юмор помогает в эмоциональной регуляции.",
+    "category": "notes",
+    "expected_tool": "read_notes",
+    "expected_topic": "emotional_regulation"
+  },
+  {
+    "id": 6,
+    "question": "Какие исследования юмора описаны в научной литературе?",
+    "category": "notes",
+    "expected_tool": "read_notes",
+    "expected_topic": "research"
+  },
+  {
+    "id": 7,
+    "question": "Приведи пример использования юмора в общении.",
+    "category": "notes",
+    "expected_tool": "read_notes",
+    "expected_topic": "examples"
+  },
+  {
+    "id": 8,
+    "question": "Почему юмор может быть оскорбительным?",
+    "category": "notes",
+    "expected_tool": "read_notes",
+    "expected_topic": "criticism"
+  },
+  {
+    "id": 9,
+    "question": "Какова роль социальной перцепции в восприятии юмора?",
+    "category": "glossary",
+    "expected_tool": "lookup_glossary",
+    "expected_term": "социальная перцепция"
+  },
+  {
+    "id": 10,
+    "question": "Может ли чувство юмора быть связано с самооценкой человека?",
+    "category": "notes",
+    "expected_tool": "read_notes",
+    "expected_topic": "research"
+  }
+]
